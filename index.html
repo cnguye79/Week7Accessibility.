@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Things To Do in Philly</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- 
+      1) Added a "Skip to main content" link for keyboard users.
+      2) Used clearer landmark labels and aria-label on nav.
+      3) Improved link text and added rel="noopener noreferrer" for target="_blank" links.
+      4) Made sure headings are in order.
+      5) Used <time> elements for dates/times to help screen readers and semantics.
+      6) Checked that the page works with keyboard only (Tab/Shift+Tab) and visible focus is provided via CSS.
+      7) No tables or images used on this page; verified none needed alt text or table headers.
+  -->
+
+  <!-- Skip link helps keyboard and screen reader users jump past repeated nav -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="layout">
+
+    <header class="site-header">
+      <h1>Things To Do in Philadelphia</h1>
+    </header>
+
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#events">Upcoming events</a>
+      <a href="#tips">Quick tips</a>
+    </nav>
+
+    <main id="main-content" tabindex="-1">
+      <h2 id="events">Upcoming Events</h2>
+
+      <section class="event" aria-labelledby="e1-title">
+        <h3 id="e1-title">Philadelphia 76ers vs. New York Knicks</h3>
+
+        <p>
+          <strong>Date:</strong>
+          <time datetime="2026-02-11">Feb 11, 2026</time>
+        </p>
+        <p>
+          <strong>Time:</strong>
+          <time datetime="2026-02-11T19:30">7:30 PM</time>
+        </p>
+        <p><strong>Location:</strong> Philadelphia, PA</p>
+
+        <p>
+          <a
+            href="https://www.ticketmaster.com/philadelphia-76ers-vs-new-york-knicks-philadelphia-pennsylvania-02-11-2026/event/3000630DDC1640DB"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Buy 76ers vs. Knicks tickets (opens in a new tab)
+          </a>
+        </p>
+
+        <!-- Found this event by checking Ticketmaster’s Philadelphia 76ers home games list -->
+      </section>
+
+      <section class="event" aria-labelledby="e2-title">
+        <h3 id="e2-title">Pay What You Wish Friday Night (Philadelphia Museum of Art)</h3>
+
+        <p>
+          <strong>Date:</strong>
+          <time datetime="2026-02-13">Feb 13, 2026</time>
+        </p>
+        <p>
+          <strong>Time:</strong>
+          <time datetime="2026-02-13T17:00">After 5:00 PM</time>
+        </p>
+        <p><strong>Location:</strong> Philadelphia Museum of Art</p>
+
+        <p>
+          <a
+            href="https://www.visitpham.org/tickets?keyword=Admission"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Museum admission and event info (opens in a new tab)
+          </a>
+        </p>
+
+        <!-- Found this event through an official Philadelphia Museum of Art press release -->
+      </section>
+
+      <section class="event" aria-labelledby="e3-title">
+        <h3 id="e3-title">Philadelphia Flyers vs. Boston Bruins</h3>
+
+        <p>
+          <strong>Date:</strong>
+          <time datetime="2026-02-28">Feb 28, 2026</time>
+        </p>
+        <p>
+          <strong>Time:</strong>
+          <time datetime="2026-02-28T15:00">3:00 PM</time>
+        </p>
+        <p><strong>Location:</strong> Philadelphia, PA</p>
+
+        <p>
+          <a
+            href="https://www.ticketmaster.com/philadelphia-flyers-vs-boston-bruins-philadelphia-pennsylvania-02-28-2026/event/300062EFA9843497"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Buy Flyers vs. Bruins tickets (opens in a new tab)
+          </a>
+        </p>
+
+        
+      </section>
+
+    </main>
+
+    <aside id="tips" class="sidebar" aria-label="Helpful tips">
+      <h2>Quick Tips</h2>
+      <ul>
+        <li>Use SEPTA to get around</li>
+        <li>Sports Complex stop is NRG Station</li>
+        <li>Dress warm in February</li>
+      </ul>
+    </aside>
+
+    <footer class="site-footer">
+      <p>Class assignment webpage</p>
+    </footer>
+
+  </div>
+</body>
+</html>
